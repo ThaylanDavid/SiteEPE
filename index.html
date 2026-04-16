@@ -1,0 +1,2565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPE – Escola Técnica de Enfermagem | Transforme Vidas com a Melhor Formação em Saúde</title>
+  <meta name="description" content="Curso Técnico em Enfermagem com certificado reconhecido pelo MEC, estágio garantido e 95% de empregabilidade. Turmas 2026 abertas. Matricule-se agora!" />
+  <meta name="keywords" content="escola técnica enfermagem, curso técnico enfermagem, EPE enfermagem, formação enfermagem, técnico em enfermagem" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="EPE – Escola Técnica de Enfermagem" />
+  <meta property="og:description" content="Seja um profissional de enfermagem em 24 meses. Certificado MEC, estágio garantido, 95% de empregabilidade." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/images/og-image.jpg" />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness","EducationalOrganization"],
+    "name": "EPE – Escola Técnica de Enfermagem",
+    "description": "Curso Técnico em Enfermagem com certificado reconhecido pelo MEC",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua das Flores, 123",
+      "addressLocality": "Sua Cidade",
+      "addressRegion": "UF",
+      "postalCode": "00000-000",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,900;1,300&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================
+       CSS VARIABLES & RESET
+    ========================================== */
+    :root {
+      --green-50:  #E8F9ED;
+      --green-100: #C8F5D4;
+      --green-400: #2DC959;
+      --green-600: #1A8F3D;
+      --green-900: #0F5224;
+      --gold:      #FFD700;
+      --gold-dark: #FFA500;
+      --white:     #FFFFFF;
+      --gray-dark: #1A1A1A;
+      --gray-mid:  #4A4A4A;
+      --gray-light:#F5F7F5;
+
+      --grad-main:   linear-gradient(135deg, #2DC959 0%, #1A8F3D 100%);
+      --grad-soft:   linear-gradient(180deg, #C8F5D4 0%, #E8F9ED 100%);
+      --grad-gold:   linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+      --grad-hero:   linear-gradient(135deg, #2DC959 0%, #1A8F3D 50%, #0F5224 100%);
+      --grad-dark:   linear-gradient(135deg, #0F5224 0%, #1A8F3D 100%);
+
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body:    'Outfit', sans-serif;
+
+      --shadow-sm: 0 2px 8px rgba(15,82,36,.08);
+      --shadow-md: 0 8px 32px rgba(15,82,36,.14);
+      --shadow-lg: 0 24px 64px rgba(15,82,36,.18);
+      --shadow-glow: 0 0 40px rgba(45,201,89,.25);
+
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-xl: 40px;
+
+      --nav-h: 72px;
+      --transition: .35s cubic-bezier(.4,0,.2,1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--gray-dark);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    button { cursor: pointer; border: none; font-family: inherit; }
+    ul { list-style: none; }
+
+    /* ==========================================
+       UTILITY
+    ========================================== */
+    .container {
+      width: min(100%, 1200px);
+      margin-inline: auto;
+      padding-inline: clamp(20px, 5vw, 60px);
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-100);
+      color: var(--green-600);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 99px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--green-900);
+    }
+
+    .section-title .accent {
+      color: var(--green-400);
+      font-style: italic;
+    }
+
+    /* ==========================================
+       BUTTONS
+    ========================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: .95rem;
+      letter-spacing: .02em;
+      padding: 14px 28px;
+      border-radius: 99px;
+      transition: all var(--transition);
+      white-space: nowrap;
+      min-height: 50px;
+    }
+
+    .btn-gold {
+      background: var(--grad-gold);
+      color: var(--green-900);
+      box-shadow: 0 4px 20px rgba(255,215,0,.4);
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(255,215,0,.55);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--white);
+      color: var(--white);
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,.12);
+      transform: translateY(-2px);
+    }
+
+    .btn-green {
+      background: var(--grad-main);
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(45,201,89,.35);
+    }
+    .btn-green:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(45,201,89,.5);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border: 2px solid var(--green-400);
+      color: var(--green-600);
+    }
+    .btn-ghost:hover {
+      background: var(--green-400);
+      color: var(--white);
+    }
+
+    /* ==========================================
+       NAVBAR
+    ========================================== */
+    #navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      height: var(--nav-h);
+      transition: background var(--transition), box-shadow var(--transition);
+    }
+
+    #navbar.scrolled {
+      background: rgba(255,255,255,.97);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 2px 24px rgba(15,82,36,.1);
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-logo-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--grad-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.1rem;
+      color: var(--white);
+      flex-shrink: 0;
+      border: 2px solid var(--green-400);
+      box-shadow: 0 0 0 3px var(--green-100);
+    }
+
+    .nav-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .nav-logo-text strong {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--green-400);
+      letter-spacing: .03em;
+    }
+
+    .nav-logo-text span {
+      font-size: .65rem;
+      font-weight: 600;
+      color: var(--green-600);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links a {
+      font-size: .875rem;
+      font-weight: 500;
+      color: var(--gray-dark);
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: all var(--transition);
+    }
+
+    #navbar:not(.scrolled) .nav-links a { color: rgba(255,255,255,.9); }
+    #navbar:not(.scrolled) .nav-logo-text strong { color: var(--gold); }
+    #navbar:not(.scrolled) .nav-logo-text span { color: rgba(255,255,255,.8); }
+
+    .nav-links a:hover {
+      background: var(--green-50);
+      color: var(--green-600);
+    }
+
+    #navbar:not(.scrolled) .nav-links a:hover {
+      background: rgba(255,255,255,.15);
+      color: var(--white);
+    }
+
+    .nav-cta .btn { font-size: .85rem; padding: 11px 22px; }
+
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      padding: 6px;
+      border-radius: 8px;
+    }
+
+    .nav-hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: all var(--transition);
+    }
+
+    #navbar.scrolled .nav-hamburger span { background: var(--green-900); }
+
+    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      top: var(--nav-h);
+      background: var(--white);
+      padding: 24px;
+      z-index: 999;
+      flex-direction: column;
+      gap: 4px;
+      overflow-y: auto;
+    }
+
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      display: block;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--green-900);
+      padding: 14px 16px;
+      border-radius: 12px;
+      border-bottom: 1px solid var(--green-50);
+    }
+    .mobile-menu a:hover { background: var(--green-50); }
+    .mobile-menu .btn { margin-top: 16px; width: 100%; }
+
+    /* ==========================================
+       HERO
+    ========================================== */
+    #hero {
+      min-height: 100vh;
+      background: var(--grad-hero);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      padding-top: var(--nav-h);
+    }
+
+    .hero-bg-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: .07;
+      background-image:
+        radial-gradient(circle at 20% 50%, #fff 1px, transparent 1px),
+        radial-gradient(circle at 80% 20%, #fff 1px, transparent 1px);
+      background-size: 48px 48px, 36px 36px;
+    }
+
+    .hero-blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: .15;
+    }
+    .hero-blob-1 {
+      width: 600px;
+      height: 600px;
+      background: #FFD700;
+      top: -200px;
+      right: -100px;
+    }
+    .hero-blob-2 {
+      width: 400px;
+      height: 400px;
+      background: #fff;
+      bottom: -100px;
+      left: -100px;
+    }
+
+    .hero-inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      padding-block: 80px 60px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,215,0,.18);
+      border: 1px solid rgba(255,215,0,.4);
+      color: var(--gold);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 7px 18px;
+      border-radius: 99px;
+      margin-bottom: 24px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 8px; height: 8px;
+      background: var(--gold);
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%,100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .5; transform: scale(1.4); }
+    }
+
+    .hero-h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4vw, 3.4rem);
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+
+    .hero-h1 em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .hero-sub {
+      font-size: clamp(.95rem, 1.5vw, 1.1rem);
+      color: rgba(255,255,255,.85);
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 32px;
+    }
+
+    .hero-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+
+    .hero-bullet {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: .9rem;
+      font-weight: 500;
+      color: rgba(255,255,255,.92);
+    }
+
+    .bullet-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--grad-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .7rem;
+      font-weight: 900;
+      color: var(--green-900);
+      flex-shrink: 0;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-img-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg), var(--shadow-glow);
+      background: var(--green-100);
+    }
+
+    .hero-img-placeholder {
+      width: 100%;
+      aspect-ratio: 4/5;
+      background: linear-gradient(160deg, var(--green-100) 0%, var(--green-50) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .hero-img-placeholder .ph-icon {
+      font-size: 5rem;
+      opacity: .3;
+    }
+
+    .hero-img-placeholder .ph-text {
+      font-size: .75rem;
+      font-weight: 600;
+      color: var(--green-600);
+      opacity: .6;
+      letter-spacing: .06em;
+    }
+
+    .hero-img-wrap img {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+    }
+
+    .floating-badge {
+      position: absolute;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 14px 20px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .fb-top {
+      top: 24px;
+      right: -30px;
+      animation-delay: -.5s;
+    }
+
+    .fb-bottom {
+      bottom: 40px;
+      left: -30px;
+      animation-delay: -2s;
+    }
+
+    .fb-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--grad-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .fb-text strong {
+      display: block;
+      font-size: .9rem;
+      font-weight: 800;
+      color: var(--green-900);
+      line-height: 1.1;
+    }
+
+    .fb-text span {
+      font-size: .72rem;
+      color: var(--gray-mid);
+    }
+
+    /* Decorative icons */
+    .deco-icons {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .deco-icon {
+      position: absolute;
+      font-size: 2rem;
+      opacity: .12;
+      animation: spin-slow 20s linear infinite;
+    }
+
+    @keyframes spin-slow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* ==========================================
+       STATS
+    ========================================== */
+    #stats {
+      background: var(--white);
+      padding: 60px 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+    }
+
+    .stat-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 28px 32px;
+      border-radius: var(--radius-lg);
+      border: 1.5px solid var(--green-100);
+      background: var(--white);
+      transition: all var(--transition);
+    }
+
+    .stat-card:hover {
+      border-color: var(--green-400);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .stat-icon-wrap {
+      width: 60px;
+      height: 60px;
+      border-radius: var(--radius-md);
+      background: var(--grad-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      flex-shrink: 0;
+    }
+
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 900;
+      color: var(--green-400);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: .875rem;
+      font-weight: 500;
+      color: var(--gray-mid);
+      margin-top: 4px;
+    }
+
+    /* ==========================================
+       WHY EPE
+    ========================================== */
+    #why {
+      background: var(--green-50);
+      padding: 96px 0;
+    }
+
+    .why-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 60px;
+    }
+
+    .why-header .section-title { font-size: clamp(1.8rem, 3vw, 2.6rem); }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .why-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      border: 1.5px solid transparent;
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--grad-main);
+      opacity: 0;
+      transition: opacity var(--transition);
+      z-index: 0;
+    }
+
+    .why-card:hover {
+      border-color: var(--green-400);
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .why-card:hover::before { opacity: 1; }
+    .why-card:hover .why-card-icon { background: rgba(255,255,255,.2); }
+    .why-card:hover .why-card-title,
+    .why-card:hover .why-card-text { color: var(--white); }
+
+    .why-card > * { position: relative; z-index: 1; }
+
+    .why-card-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-md);
+      background: var(--green-100);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      transition: background var(--transition);
+    }
+
+    .why-card-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--green-900);
+      margin-bottom: 10px;
+      transition: color var(--transition);
+    }
+
+    .why-card-text {
+      font-size: .875rem;
+      color: var(--gray-mid);
+      line-height: 1.65;
+      transition: color var(--transition);
+    }
+
+    /* ==========================================
+       COURSE / ACCORDION
+    ========================================== */
+    #course {
+      padding: 96px 0;
+      background: var(--white);
+    }
+
+    .course-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .course-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+      margin-bottom: 32px;
+    }
+
+    .meta-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-50);
+      border: 1px solid var(--green-100);
+      border-radius: 99px;
+      padding: 8px 18px;
+      font-size: .83rem;
+      font-weight: 600;
+      color: var(--green-600);
+    }
+
+    .course-info-text {
+      font-size: .95rem;
+      color: var(--gray-mid);
+      line-height: 1.75;
+      margin-bottom: 28px;
+    }
+
+    .accordion-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .acc-item {
+      border: 1.5px solid var(--green-100);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color var(--transition);
+    }
+
+    .acc-item.open {
+      border-color: var(--green-400);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .acc-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 22px;
+      cursor: pointer;
+      background: var(--white);
+      transition: background var(--transition);
+      gap: 16px;
+    }
+
+    .acc-header:hover { background: var(--green-50); }
+    .acc-item.open .acc-header { background: var(--green-50); }
+
+    .acc-header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .acc-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--green-100);
+      color: var(--green-600);
+      font-size: .8rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .acc-item.open .acc-num {
+      background: var(--green-400);
+      color: var(--white);
+    }
+
+    .acc-title {
+      font-weight: 700;
+      font-size: .95rem;
+      color: var(--green-900);
+    }
+
+    .acc-arrow {
+      font-size: .75rem;
+      color: var(--green-400);
+      transition: transform var(--transition);
+      flex-shrink: 0;
+    }
+
+    .acc-item.open .acc-arrow { transform: rotate(180deg); }
+
+    .acc-body {
+      display: none;
+      padding: 0 22px 18px;
+      border-top: 1px solid var(--green-100);
+    }
+
+    .acc-item.open .acc-body { display: block; }
+
+    .acc-body ul {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-top: 14px;
+    }
+
+    .acc-body li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .875rem;
+      color: var(--gray-mid);
+    }
+
+    .acc-body li::before {
+      content: '→';
+      color: var(--green-400);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================
+       TESTIMONIALS
+    ========================================== */
+    #testimonials {
+      background: var(--grad-dark);
+      padding: 96px 0;
+      overflow: hidden;
+    }
+
+    #testimonials .section-label {
+      background: rgba(255,255,255,.12);
+      color: var(--gold);
+    }
+
+    #testimonials .section-title { color: var(--white); }
+
+    .testi-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 56px;
+    }
+
+    .testi-slider {
+      position: relative;
+    }
+
+    .testi-track {
+      display: flex;
+      gap: 24px;
+      transition: transform .5s cubic-bezier(.4,0,.2,1);
+    }
+
+    .testi-card {
+      flex: 0 0 calc(33.333% - 16px);
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      backdrop-filter: blur(8px);
+      transition: all var(--transition);
+    }
+
+    .testi-card:hover {
+      background: rgba(255,255,255,.12);
+      transform: translateY(-4px);
+    }
+
+    .testi-stars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 16px;
+    }
+
+    .testi-stars span { color: var(--gold); font-size: 1rem; }
+
+    .testi-quote {
+      font-size: .95rem;
+      color: rgba(255,255,255,.85);
+      line-height: 1.75;
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+
+    .testi-quote::before {
+      content: '"';
+      font-family: var(--font-display);
+      font-size: 3rem;
+      color: var(--green-400);
+      line-height: 0;
+      vertical-align: -1rem;
+      margin-right: 4px;
+    }
+
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 20px;
+    }
+
+    .testi-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: var(--green-600);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .testi-author-name {
+      font-weight: 700;
+      font-size: .9rem;
+      color: var(--white);
+    }
+
+    .testi-author-role {
+      font-size: .78rem;
+      color: rgba(255,255,255,.55);
+      margin-top: 2px;
+    }
+
+    .testi-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 40px;
+    }
+
+    .testi-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,.25);
+      background: transparent;
+      color: var(--white);
+      font-size: 1.1rem;
+      transition: all var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .testi-btn:hover {
+      border-color: var(--green-400);
+      background: var(--green-400);
+    }
+
+    .testi-dots {
+      display: flex;
+      gap: 8px;
+    }
+
+    .testi-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 99px;
+      background: rgba(255,255,255,.25);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .testi-dot.active {
+      width: 24px;
+      background: var(--green-400);
+    }
+
+    /* ==========================================
+       STEPS
+    ========================================== */
+    #steps {
+      padding: 96px 0;
+      background: var(--green-50);
+    }
+
+    .steps-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 60px;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 32px;
+      left: calc(12.5% + 24px);
+      width: calc(75% - 48px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--green-400), var(--green-400));
+      background-size: 200%;
+    }
+
+    .step-card {
+      text-align: center;
+      position: relative;
+    }
+
+    .step-num-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 3px solid var(--green-100);
+      margin: 0 auto 20px;
+      z-index: 1;
+      transition: all var(--transition);
+    }
+
+    .step-card:hover .step-num-wrap {
+      background: var(--grad-main);
+      border-color: var(--green-400);
+      box-shadow: var(--shadow-glow);
+    }
+
+    .step-num {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--green-400);
+      transition: color var(--transition);
+    }
+
+    .step-card:hover .step-num { color: var(--white); }
+
+    .step-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--green-900);
+      margin-bottom: 8px;
+    }
+
+    .step-text {
+      font-size: .845rem;
+      color: var(--gray-mid);
+      line-height: 1.6;
+    }
+
+    /* ==========================================
+       FAQ
+    ========================================== */
+    #faq {
+      padding: 96px 0;
+      background: var(--white);
+    }
+
+    .faq-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 56px;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border: 1.5px solid var(--green-100);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color var(--transition);
+    }
+
+    .faq-item.open { border-color: var(--green-400); }
+
+    .faq-q {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px;
+      cursor: pointer;
+      gap: 12px;
+      background: var(--white);
+      transition: background var(--transition);
+    }
+
+    .faq-q:hover,
+    .faq-item.open .faq-q { background: var(--green-50); }
+
+    .faq-q-text {
+      font-weight: 700;
+      font-size: .875rem;
+      color: var(--green-900);
+      line-height: 1.45;
+    }
+
+    .faq-arrow {
+      font-size: .7rem;
+      color: var(--green-400);
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+    .faq-a {
+      display: none;
+      padding: 0 20px 16px;
+      font-size: .875rem;
+      color: var(--gray-mid);
+      line-height: 1.7;
+      border-top: 1px solid var(--green-100);
+      padding-top: 14px;
+    }
+
+    .faq-item.open .faq-a { display: block; }
+
+    /* ==========================================
+       CONTACT
+    ========================================== */
+    #contact {
+      padding: 96px 0;
+      background: var(--green-50);
+    }
+
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .contact-header {
+      margin-bottom: 36px;
+    }
+
+    .contact-header .section-title {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 12px;
+    }
+
+    .contact-header p {
+      font-size: 1rem;
+      color: var(--gray-mid);
+      line-height: 1.65;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group label {
+      font-size: .82rem;
+      font-weight: 700;
+      color: var(--green-900);
+      letter-spacing: .04em;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      font-family: var(--font-body);
+      font-size: .9rem;
+      color: var(--gray-dark);
+      background: var(--white);
+      border: 1.5px solid var(--green-100);
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      transition: all var(--transition);
+      outline: none;
+      width: 100%;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--green-400);
+      box-shadow: 0 0 0 4px rgba(45,201,89,.12);
+    }
+
+    .form-group input.invalid,
+    .form-group select.invalid,
+    .form-group textarea.invalid {
+      border-color: #e53e3e;
+    }
+
+    .form-group .error-msg {
+      font-size: .75rem;
+      color: #e53e3e;
+      display: none;
+    }
+
+    .form-group.has-error .error-msg { display: block; }
+
+    .form-group textarea { resize: vertical; min-height: 110px; }
+
+    .form-submit { width: 100%; }
+
+    /* Contact Info */
+    .contact-info {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      border: 1.5px solid var(--green-100);
+    }
+
+    .contact-info-title {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--green-900);
+      margin-bottom: 24px;
+    }
+
+    .ci-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .ci-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .ci-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--green-50);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .ci-label {
+      font-size: .75rem;
+      font-weight: 700;
+      color: var(--green-600);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .ci-value {
+      font-size: .9rem;
+      font-weight: 500;
+      color: var(--gray-dark);
+      line-height: 1.4;
+    }
+
+    .whatsapp-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px;
+      background: #25D366;
+      color: var(--white);
+      font-weight: 700;
+      font-size: .9rem;
+      border-radius: var(--radius-sm);
+      transition: all var(--transition);
+      box-shadow: 0 4px 16px rgba(37,211,102,.3);
+    }
+
+    .whatsapp-btn:hover {
+      background: #128C7E;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(37,211,102,.4);
+    }
+
+    /* ==========================================
+       CTA BANNER
+    ========================================== */
+    #cta-banner {
+      padding: 80px 0;
+      background: var(--grad-hero);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    #cta-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 50% 50%, rgba(255,215,0,.08) 0%, transparent 60%);
+    }
+
+    .cta-banner-inner { position: relative; }
+
+    .cta-banner-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .cta-banner-sub {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,.8);
+      margin-bottom: 36px;
+      max-width: 560px;
+      margin-inline: auto;
+    }
+
+    .cta-banner-btns {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* ==========================================
+       FOOTER
+    ========================================== */
+    footer {
+      background: var(--green-900);
+      padding: 64px 0 32px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+      margin-bottom: 32px;
+    }
+
+    .footer-brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand-logo .logo-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--grad-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1rem;
+      color: var(--white);
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--green-400);
+    }
+
+    .footer-brand-sub {
+      font-size: .7rem;
+      color: rgba(255,255,255,.5);
+      letter-spacing: .06em;
+    }
+
+    .footer-brand-desc {
+      font-size: .85rem;
+      color: rgba(255,255,255,.55);
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-link {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(255,255,255,.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      color: rgba(255,255,255,.7);
+      transition: all var(--transition);
+      border: 1px solid rgba(255,255,255,.08);
+    }
+
+    .social-link:hover {
+      background: var(--green-400);
+      color: var(--white);
+      border-color: var(--green-400);
+    }
+
+    .footer-col-title {
+      font-weight: 800;
+      font-size: .8rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--green-400);
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      font-size: .875rem;
+      color: rgba(255,255,255,.55);
+      transition: color var(--transition);
+    }
+
+    .footer-links a:hover { color: var(--green-100); }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-bottom p {
+      font-size: .78rem;
+      color: rgba(255,255,255,.3);
+    }
+
+    /* ==========================================
+       ANIMATIONS (SCROLL REVEAL)
+    ========================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .2s; }
+    .reveal-delay-3 { transition-delay: .3s; }
+    .reveal-delay-4 { transition-delay: .4s; }
+
+    /* ==========================================
+       RESPONSIVE
+    ========================================== */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .hero-sub { margin-inline: auto; }
+      .hero-bullets { align-items: center; }
+      .hero-ctas { justify-content: center; }
+      .hero-visual { display: none; }
+
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .course-inner { grid-template-columns: 1fr; }
+      .contact-inner { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+
+      .steps-grid { grid-template-columns: 1fr 1fr; }
+      .steps-grid::before { display: none; }
+
+      .faq-grid { grid-template-columns: 1fr; }
+
+      .testi-card { flex: 0 0 calc(50% - 12px); }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+
+      .stats-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .testi-card { flex: 0 0 100%; }
+
+      .footer-top { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+
+      .fb-top, .fb-bottom { display: none; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-ctas { flex-direction: column; }
+      .hero-ctas .btn { width: 100%; }
+      .cta-banner-btns .btn { width: 100%; max-width: 300px; }
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--white); }
+    ::-webkit-scrollbar-thumb { background: var(--green-400); border-radius: 3px; }
+
+    /* Focus visible */
+    :focus-visible {
+      outline: 3px solid var(--green-400);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar" role="navigation" aria-label="Menu principal">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- Logo -->
+        <a href="#hero" class="nav-logo" aria-label="EPE - Escola Técnica de Enfermagem, ir ao topo">
+          <div class="nav-logo-icon" aria-hidden="true">EPE</div>
+          <div class="nav-logo-text">
+            <strong>EPE</strong>
+            <span>Escola Técnica</span>
+          </div>
+        </a>
+
+        <!-- Desktop Links -->
+        <ul class="nav-links" role="list">
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#why">Diferenciais</a></li>
+          <li><a href="#course">O Curso</a></li>
+          <li><a href="#testimonials">Depoimentos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+
+        <!-- CTA -->
+        <div class="nav-cta">
+          <a href="#contact" class="btn btn-gold" aria-label="Ir para formulário de matrícula">
+            Matricule-se Agora
+          </a>
+        </div>
+
+        <!-- Hamburger -->
+        <button class="nav-hamburger" id="hamburgerBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu mobile">
+    <a href="#hero" class="mobile-link">🏠 Início</a>
+    <a href="#why" class="mobile-link">⭐ Diferenciais</a>
+    <a href="#course" class="mobile-link">📚 O Curso</a>
+    <a href="#testimonials" class="mobile-link">💬 Depoimentos</a>
+    <a href="#steps" class="mobile-link">📋 Como se Matricular</a>
+    <a href="#faq" class="mobile-link">❓ FAQ</a>
+    <a href="#contact" class="mobile-link">📞 Contato</a>
+    <a href="#contact" class="btn btn-gold">Matricule-se Agora ✦</a>
+  </div>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" aria-label="Seção principal">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-inner">
+          <!-- Text -->
+          <div class="hero-content">
+            <div class="hero-badge" aria-label="Turmas 2026 Abertas">
+              Turmas 2026 Abertas
+            </div>
+
+            <h1 class="hero-h1">
+              Transforme Vidas<br>
+              Começando<br>
+              <em>pela Sua</em>
+            </h1>
+
+            <p class="hero-sub">
+              Curso Técnico em Enfermagem com formação completa, corpo docente experiente e alta empregabilidade. Comece sua carreira na área da saúde.
+            </p>
+
+            <ul class="hero-bullets" aria-label="Benefícios do curso">
+              <li class="hero-bullet">
+                <div class="bullet-icon" aria-hidden="true">✓</div>
+                Certificado reconhecido pelo MEC
+              </li>
+              <li class="hero-bullet">
+                <div class="bullet-icon" aria-hidden="true">✓</div>
+                Estágio supervisionado garantido
+              </li>
+              <li class="hero-bullet">
+                <div class="bullet-icon" aria-hidden="true">✓</div>
+                95% de empregabilidade em 6 meses
+              </li>
+              <li class="hero-bullet">
+                <div class="bullet-icon" aria-hidden="true">✓</div>
+                Aulas práticas em laboratórios equipados
+              </li>
+            </ul>
+
+            <div class="hero-ctas">
+              <a href="#contact" class="btn btn-gold" aria-label="Ir para formulário de inscrição">
+                Quero Me Inscrever Agora ✦
+              </a>
+              <a href="#course" class="btn btn-outline" aria-label="Ver grade curricular do curso">
+                Ver Grade Curricular
+              </a>
+            </div>
+          </div>
+
+          <!-- Visual -->
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-img-wrap">
+              <!-- Replace with: <img src="/assets/images/hero-estudante.jpg" alt="Estudante de Enfermagem da EPE em uniforme durante aula prática" loading="eager" /> -->
+              <div class="hero-img-placeholder">
+                <div class="ph-icon">🏥</div>
+                <div class="ph-text">/assets/images/hero-estudante.jpg</div>
+              </div>
+            </div>
+
+            <!-- Floating badges -->
+            <div class="floating-badge fb-top">
+              <div class="fb-icon">🎓</div>
+              <div class="fb-text">
+                <strong>MEC Reconhecido</strong>
+                <span>Diploma válido nacional</span>
+              </div>
+            </div>
+            <div class="floating-badge fb-bottom">
+              <div class="fb-icon">📈</div>
+              <div class="fb-text">
+                <strong>95% Empregabilidade</strong>
+                <span>Em até 6 meses</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <section id="stats" aria-label="Números da EPE">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-icon-wrap" aria-hidden="true">🏆</div>
+            <div>
+              <div class="stat-num" data-target="13" data-suffix="+">0+</div>
+              <div class="stat-label">Anos de Excelência</div>
+            </div>
+          </div>
+          <div class="stat-card reveal reveal-delay-1">
+            <div class="stat-icon-wrap" aria-hidden="true">👩‍⚕️</div>
+            <div>
+              <div class="stat-num" data-target="1000" data-suffix="+">0+</div>
+              <div class="stat-label">Alunos Formados</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY EPE ===================== -->
+    <section id="why" aria-label="Por que escolher a EPE">
+      <div class="container">
+        <header class="why-header reveal">
+          <div class="section-label">✦ Nossos Diferenciais</div>
+          <h2 class="section-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">
+            Por que escolher<br><span class="accent">a EPE?</span>
+          </h2>
+        </header>
+
+        <div class="why-grid" role="list">
+          <div class="why-card reveal" role="listitem">
+            <div class="why-card-icon" aria-hidden="true">👨‍🏫</div>
+            <h3 class="why-card-title">Corpo Docente Qualificado</h3>
+            <p class="why-card-text">Professores mestres e doutores com experiência de mercado e dedicação à formação de profissionais excepcionais.</p>
+          </div>
+          <div class="why-card reveal reveal-delay-1" role="listitem">
+            <div class="why-card-icon" aria-hidden="true">🔬</div>
+            <h3 class="why-card-title">Infraestrutura Completa</h3>
+            <p class="why-card-text">Laboratórios simuladores de última geração com equipamentos idênticos aos utilizados nos melhores hospitais.</p>
+          </div>
+          <div class="why-card reveal reveal-delay-2" role="listitem">
+            <div class="why-card-icon" aria-hidden="true">🏥</div>
+            <h3 class="why-card-title">Estágio Garantido</h3>
+            <p class="why-card-text">Parceria com os principais hospitais da região para garantir sua experiência prática supervisionada.</p>
+          </div>
+          <div class="why-card reveal reveal-delay-1" role="listitem">
+            <div class="why-card-icon" aria-hidden="true">📜</div>
+            <h3 class="why-card-title">Certificado Reconhecido</h3>
+            <p class="why-card-text">Diploma válido em todo território nacional, reconhecido pelo MEC, abrindo portas em todo o Brasil.</p>
+          </div>
+          <div class="why-card reveal reveal-delay-2" role="listitem">
+            <div class="why-card-icon" aria-hidden="true">📈</div>
+            <h3 class="why-card-title">Alta Empregabilidade</h3>
+            <p class="why-card-text">Acompanhamento de carreira e orientação profissional com 95% dos formandos empregados em 6 meses.</p>
+          </div>
+          <div class="why-card reveal reveal-delay-3" role="listitem">
+            <div class="why-card-icon" aria-hidden="true">💛</div>
+            <h3 class="why-card-title">Suporte ao Aluno</h3>
+            <p class="why-card-text">Equipe pedagógica dedicada ao seu sucesso, com tutoria individualizada e apoio em toda a jornada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COURSE ===================== -->
+    <section id="course" aria-label="Grade curricular do curso técnico em enfermagem">
+      <div class="container">
+        <div class="course-inner">
+          <div class="course-left reveal">
+            <div class="section-label">📚 Grade Curricular</div>
+            <h2 class="section-title" style="font-size:clamp(1.8rem,3vw,2.4rem)">
+              O que você vai<br><span class="accent">aprender</span>
+            </h2>
+
+            <div class="course-meta" role="list" aria-label="Informações do curso">
+              <div class="meta-pill" role="listitem">🕐 24 meses</div>
+              <div class="meta-pill" role="listitem">🏫 Presencial</div>
+              <div class="meta-pill" role="listitem">✅ MEC Reconhecido</div>
+            </div>
+
+            <p class="course-info-text">
+              Nossa grade curricular foi desenvolvida para oferecer uma formação técnica completa, unindo teoria e prática para que você esteja pronto(a) para atuar com excelência no mercado de trabalho.
+            </p>
+
+            <a href="#contact" class="btn btn-green">
+              Solicitar Ementa Completa
+            </a>
+          </div>
+
+          <div class="course-right reveal reveal-delay-1">
+            <div class="accordion-list" role="list">
+
+              <div class="acc-item open" role="listitem">
+                <div class="acc-header" role="button" tabindex="0" aria-expanded="true" aria-controls="acc1">
+                  <div class="acc-header-left">
+                    <div class="acc-num">1</div>
+                    <span class="acc-title">Fundamentos de Enfermagem</span>
+                  </div>
+                  <span class="acc-arrow" aria-hidden="true">▼</span>
+                </div>
+                <div class="acc-body" id="acc1" role="region">
+                  <ul>
+                    <li>Anatomia e Fisiologia Humana</li>
+                    <li>Microbiologia e Parasitologia</li>
+                    <li>Ética e Legislação em Saúde</li>
+                    <li>Biossegurança e Controle de Infecções</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="acc-item" role="listitem">
+                <div class="acc-header" role="button" tabindex="0" aria-expanded="false" aria-controls="acc2">
+                  <div class="acc-header-left">
+                    <div class="acc-num">2</div>
+                    <span class="acc-title">Procedimentos e Técnicas</span>
+                  </div>
+                  <span class="acc-arrow" aria-hidden="true">▼</span>
+                </div>
+                <div class="acc-body" id="acc2" role="region">
+                  <ul>
+                    <li>Técnicas de Enfermagem Básicas e Avançadas</li>
+                    <li>Administração de Medicamentos</li>
+                    <li>Curativo e Controle de Feridas</li>
+                    <li>Coleta de Material para Exames</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="acc-item" role="listitem">
+                <div class="acc-header" role="button" tabindex="0" aria-expanded="false" aria-controls="acc3">
+                  <div class="acc-header-left">
+                    <div class="acc-num">3</div>
+                    <span class="acc-title">Enfermagem Clínica e Hospitalar</span>
+                  </div>
+                  <span class="acc-arrow" aria-hidden="true">▼</span>
+                </div>
+                <div class="acc-body" id="acc3" role="region">
+                  <ul>
+                    <li>Cuidados ao Paciente Crítico</li>
+                    <li>Enfermagem em CTI / UTI</li>
+                    <li>Saúde do Idoso e Geriatria</li>
+                    <li>Saúde da Criança e do Adolescente</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="acc-item" role="listitem">
+                <div class="acc-header" role="button" tabindex="0" aria-expanded="false" aria-controls="acc4">
+                  <div class="acc-header-left">
+                    <div class="acc-num">4</div>
+                    <span class="acc-title">Saúde Materno-Infantil</span>
+                  </div>
+                  <span class="acc-arrow" aria-hidden="true">▼</span>
+                </div>
+                <div class="acc-body" id="acc4" role="region">
+                  <ul>
+                    <li>Obstetrícia e Cuidados no Parto</li>
+                    <li>Saúde da Mulher</li>
+                    <li>Neonatologia</li>
+                    <li>Planejamento Familiar</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="acc-item" role="listitem">
+                <div class="acc-header" role="button" tabindex="0" aria-expanded="false" aria-controls="acc5">
+                  <div class="acc-header-left">
+                    <div class="acc-num">5</div>
+                    <span class="acc-title">Urgência, Emergência e Estágio</span>
+                  </div>
+                  <span class="acc-arrow" aria-hidden="true">▼</span>
+                </div>
+                <div class="acc-body" id="acc5" role="region">
+                  <ul>
+                    <li>Primeiros Socorros e Suporte Básico de Vida</li>
+                    <li>Enfermagem em Emergência</li>
+                    <li>Estágio Supervisionado (Hospital e UBS)</li>
+                    <li>Trabalho de Conclusão de Curso</li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials" aria-label="Depoimentos de alunos">
+      <div class="container">
+        <header class="testi-header reveal">
+          <div class="section-label">💬 Depoimentos</div>
+          <h2 class="section-title">
+            O que dizem nossos<br><span style="color:var(--gold);font-style:italic">formandos</span>
+          </h2>
+        </header>
+
+        <div class="testi-slider" aria-label="Carrossel de depoimentos">
+          <div class="testi-track" id="testiTrack">
+
+            <article class="testi-card">
+              <div class="testi-stars" aria-label="5 estrelas">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <blockquote class="testi-quote">
+                Depois que me formei na EPE, consegui meu primeiro emprego em apenas 2 meses. A escola me preparou de forma incrível para a realidade do mercado!
+              </blockquote>
+              <div class="testi-author">
+                <!-- Replace with: <img src="/assets/images/depoimento-1.jpg" alt="Foto de Maria Silva" width="48" height="48" loading="lazy" /> -->
+                <div class="testi-avatar" aria-hidden="true">MS</div>
+                <div>
+                  <div class="testi-author-name">Maria Silva</div>
+                  <div class="testi-author-role">Formada em 2023 · Enfermeira no Hospital São Paulo</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testi-card">
+              <div class="testi-stars" aria-label="5 estrelas">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <blockquote class="testi-quote">
+                A estrutura da escola é excelente. Os laboratórios simularam perfeitamente o ambiente hospitalar. Me senti preparado desde o primeiro dia de estágio.
+              </blockquote>
+              <div class="testi-author">
+                <div class="testi-avatar" aria-hidden="true">JO</div>
+                <div>
+                  <div class="testi-author-name">João Oliveira</div>
+                  <div class="testi-author-role">Formado em 2022 · Técnico em UPA Regional</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testi-card">
+              <div class="testi-stars" aria-label="5 estrelas">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <blockquote class="testi-quote">
+                Os professores são profissionais incríveis. A EPE não é só uma escola, é uma família que cuida do seu futuro. Recomendo a todos!
+              </blockquote>
+              <div class="testi-author">
+                <div class="testi-avatar" aria-hidden="true">AC</div>
+                <div>
+                  <div class="testi-author-name">Ana Costa</div>
+                  <div class="testi-author-role">Formada em 2024 · Técnica em Clínica Particular</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testi-card">
+              <div class="testi-stars" aria-label="5 estrelas">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <blockquote class="testi-quote">
+                Mudei de área aos 35 anos e a EPE me acolheu com toda a estrutura e suporte necessários. Hoje sou técnica em enfermagem e não me arrependo!
+              </blockquote>
+              <div class="testi-author">
+                <div class="testi-avatar" aria-hidden="true">RS</div>
+                <div>
+                  <div class="testi-author-name">Renata Santos</div>
+                  <div class="testi-author-role">Formada em 2023 · Técnica em Hospital Público</div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="testi-controls" aria-label="Controles do carrossel">
+          <button class="testi-btn" id="testiPrev" aria-label="Depoimento anterior">‹</button>
+          <div class="testi-dots" role="tablist" id="testiDots"></div>
+          <button class="testi-btn" id="testiNext" aria-label="Próximo depoimento">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STEPS ===================== -->
+    <section id="steps" aria-label="Como se matricular">
+      <div class="container">
+        <header class="steps-header reveal">
+          <div class="section-label">📋 Processo Simples</div>
+          <h2 class="section-title" style="font-size:clamp(1.8rem,3vw,2.4rem)">
+            Como se <span class="accent">Matricular</span>
+          </h2>
+          <p style="color:var(--gray-mid);margin-top:14px;font-size:.95rem">Em 4 passos simples, você começa sua nova carreira</p>
+        </header>
+
+        <div class="steps-grid" role="list">
+          <div class="step-card reveal" role="listitem">
+            <div class="step-num-wrap" aria-hidden="true">
+              <span class="step-num">01</span>
+            </div>
+            <h3 class="step-title">Preencha o Formulário</h3>
+            <p class="step-text">Inscrição online rápida e simples. Leva menos de 2 minutos para preencher.</p>
+          </div>
+          <div class="step-card reveal reveal-delay-1" role="listitem">
+            <div class="step-num-wrap" aria-hidden="true">
+              <span class="step-num">02</span>
+            </div>
+            <h3 class="step-title">Agende sua Visita</h3>
+            <p class="step-text">Venha conhecer nossa estrutura completa e tirar todas as suas dúvidas pessoalmente.</p>
+          </div>
+          <div class="step-card reveal reveal-delay-2" role="listitem">
+            <div class="step-num-wrap" aria-hidden="true">
+              <span class="step-num">03</span>
+            </div>
+            <h3 class="step-title">Faça a Matrícula</h3>
+            <p class="step-text">Documentação simplificada e condições especiais para garantir sua vaga com tranquilidade.</p>
+          </div>
+          <div class="step-card reveal reveal-delay-3" role="listitem">
+            <div class="step-num-wrap" aria-hidden="true">
+              <span class="step-num">04</span>
+            </div>
+            <h3 class="step-title">Comece a Estudar</h3>
+            <p class="step-text">Início imediato das aulas com todo o suporte da equipe EPE ao seu lado.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section id="faq" aria-label="Perguntas frequentes">
+      <div class="container">
+        <header class="faq-header reveal">
+          <div class="section-label">❓ Dúvidas Frequentes</div>
+          <h2 class="section-title" style="font-size:clamp(1.8rem,3vw,2.4rem)">
+            Perguntas <span class="accent">Frequentes</span>
+          </h2>
+        </header>
+
+        <div class="faq-grid" role="list">
+
+          <div class="faq-item" role="listitem">
+            <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+              <span class="faq-q-text">Qual a duração do curso?</span>
+              <span class="faq-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-a" role="region">O Curso Técnico em Enfermagem da EPE tem duração de 24 meses, com aulas presenciais e carga horária que inclui estágio supervisionado.</div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+              <span class="faq-q-text">Preciso ter experiência na área?</span>
+              <span class="faq-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-a" role="region">Não! O curso foi desenvolvido para iniciantes na área de saúde. Basta ter concluído o Ensino Médio e vontade de aprender.</div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+              <span class="faq-q-text">A escola oferece estágio?</span>
+              <span class="faq-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-a" role="region">Sim! A EPE tem parceria com os principais hospitais, clínicas e unidades de saúde da região, garantindo o estágio supervisionado de todos os alunos.</div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+              <span class="faq-q-text">Qual o valor da matrícula e mensalidade?</span>
+              <span class="faq-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-a" role="region">Entre em contato conosco para saber sobre as condições especiais, descontos e formas de pagamento disponíveis para novas turmas 2026.</div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+              <span class="faq-q-text">O certificado é reconhecido pelo MEC?</span>
+              <span class="faq-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-a" role="region">Sim! A EPE é credenciada e autorizada pelo MEC, e nosso diploma tem validade em todo o território nacional, inclusive para progressão de carreira.</div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+              <span class="faq-q-text">Posso financiar o curso?</span>
+              <span class="faq-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-a" role="region">Sim! Trabalhamos com diversas opções de financiamento e parcelamento para que a sua formação caiba no seu bolso. Consulte-nos!</div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+              <span class="faq-q-text">Qual a grade curricular?</span>
+              <span class="faq-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-a" role="region">O curso abrange fundamentos de enfermagem, anatomia, procedimentos clínicos, saúde materno-infantil, urgência e emergência, além de estágio supervisionado.</div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+              <span class="faq-q-text">Há aulas práticas?</span>
+              <span class="faq-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-a" role="region">Absolutamente! Nossa estrutura conta com laboratórios simuladores completos. Você praticará todos os procedimentos antes de ir ao estágio.</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" aria-label="Formulário de contato e matrícula">
+      <div class="container">
+        <div class="contact-inner">
+          <!-- Form -->
+          <div class="reveal">
+            <div class="contact-header">
+              <div class="section-label">📩 Entre em Contato</div>
+              <h2 class="section-title">
+                Pronto para Começar<br>
+                <span class="accent">sua Carreira?</span>
+              </h2>
+              <p>Entre em contato agora mesmo e garanta sua vaga com condições especiais para as turmas de 2026.</p>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate aria-label="Formulário de contato da EPE">
+              <div class="form-row">
+                <div class="form-group" id="grp-nome">
+                  <label for="nome">Nome Completo *</label>
+                  <input type="text" id="nome" name="nome" placeholder="Seu nome completo" autocomplete="name" required />
+                  <span class="error-msg" role="alert">Por favor, informe seu nome.</span>
+                </div>
+                <div class="form-group" id="grp-email">
+                  <label for="email">E-mail *</label>
+                  <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required />
+                  <span class="error-msg" role="alert">Por favor, informe um e-mail válido.</span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group" id="grp-telefone">
+                  <label for="telefone">WhatsApp / Telefone *</label>
+                  <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" autocomplete="tel" required />
+                  <span class="error-msg" role="alert">Por favor, informe seu telefone.</span>
+                </div>
+                <div class="form-group" id="grp-cidade">
+                  <label for="cidade">Cidade</label>
+                  <input type="text" id="cidade" name="cidade" placeholder="Sua cidade" autocomplete="address-level2" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="mensagem">Mensagem (opcional)</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Dúvidas, horário de preferência…" aria-required="false"></textarea>
+              </div>
+              <button type="submit" class="btn btn-green form-submit" aria-label="Enviar formulário de contato">
+                Quero Receber Mais Informações 🎓
+              </button>
+            </form>
+          </div>
+
+          <!-- Info -->
+          <div class="reveal reveal-delay-2">
+            <div class="contact-info">
+              <h3 class="contact-info-title">Informações de Contato</h3>
+              <ul class="ci-list">
+                <li class="ci-item">
+                  <div class="ci-icon" aria-hidden="true">📍</div>
+                  <div>
+                    <div class="ci-label">Endereço</div>
+                    <div class="ci-value">Rua das Flores, 123 – Centro<br>Sua Cidade – UF, 00000-000</div>
+                  </div>
+                </li>
+                <li class="ci-item">
+                  <div class="ci-icon" aria-hidden="true">📞</div>
+                  <div>
+                    <div class="ci-label">Telefone / WhatsApp</div>
+                    <div class="ci-value">(00) 0000-0000<br>(00) 90000-0000</div>
+                  </div>
+                </li>
+                <li class="ci-item">
+                  <div class="ci-icon" aria-hidden="true">✉️</div>
+                  <div>
+                    <div class="ci-label">E-mail</div>
+                    <div class="ci-value">contato@epe.edu.br</div>
+                  </div>
+                </li>
+                <li class="ci-item">
+                  <div class="ci-icon" aria-hidden="true">🕐</div>
+                  <div>
+                    <div class="ci-label">Horário de Atendimento</div>
+                    <div class="ci-value">Seg a Sex: 8h às 18h<br>Sábado: 8h às 12h</div>
+                  </div>
+                </li>
+              </ul>
+
+              <a
+                href="https://wa.me/5500000000000?text=Olá!%20Gostaria%20de%20informações%20sobre%20o%20Curso%20Técnico%20em%20Enfermagem%20da%20EPE."
+                class="whatsapp-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Falar pelo WhatsApp com a EPE"
+              >
+                <span aria-hidden="true">📱</span>
+                Falar pelo WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA BANNER ===================== -->
+    <section id="cta-banner" aria-label="Chamada para ação final">
+      <div class="container cta-banner-inner">
+        <div class="reveal">
+          <div class="section-label" style="background:rgba(255,215,0,.15);color:var(--gold);display:inline-flex;margin-bottom:16px">✦ Vagas Limitadas</div>
+          <h2 class="cta-banner-title">
+            Não perca a oportunidade<br>
+            de <em style="font-style:italic;color:var(--gold)">transformar sua vida</em>
+          </h2>
+          <p class="cta-banner-sub">Turmas 2026 com vagas limitadas. Garanta a sua antes que acabe!</p>
+          <div class="cta-banner-btns">
+            <a href="#contact" class="btn btn-gold">Garantir Minha Vaga Agora ✦</a>
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="btn btn-outline" aria-label="Falar com um consultor pelo WhatsApp">
+              📱 Falar com Consultor
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer role="contentinfo" aria-label="Rodapé da EPE">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Brand -->
+        <div>
+          <div class="footer-brand-logo">
+            <div class="logo-circle" aria-hidden="true">EPE</div>
+            <div>
+              <div class="footer-brand-name">EPE</div>
+              <div class="footer-brand-sub">Escola Técnica de Enfermagem</div>
+            </div>
+          </div>
+          <p class="footer-brand-desc">
+            Formando profissionais de enfermagem com excelência há mais de 13 anos. Seu futuro na saúde começa aqui.
+          </p>
+          <nav class="social-links" aria-label="Redes sociais da EPE">
+            <a href="#" class="social-link" aria-label="Instagram da EPE" target="_blank" rel="noopener">📸</a>
+            <a href="#" class="social-link" aria-label="Facebook da EPE" target="_blank" rel="noopener">👍</a>
+            <a href="#" class="social-link" aria-label="YouTube da EPE" target="_blank" rel="noopener">▶️</a>
+            <a href="#" class="social-link" aria-label="LinkedIn da EPE" target="_blank" rel="noopener">💼</a>
+          </nav>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h4 class="footer-col-title">Navegação</h4>
+          <nav class="footer-links" aria-label="Links rápidos">
+            <a href="#hero">Início</a>
+            <a href="#why">Diferenciais</a>
+            <a href="#course">O Curso</a>
+            <a href="#testimonials">Depoimentos</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contato</a>
+          </nav>
+        </div>
+
+        <!-- Course Info -->
+        <div>
+          <h4 class="footer-col-title">O Curso</h4>
+          <nav class="footer-links" aria-label="Links sobre o curso">
+            <a href="#course">Grade Curricular</a>
+            <a href="#course">Duração e Modalidade</a>
+            <a href="#course">Corpo Docente</a>
+            <a href="#why">Infraestrutura</a>
+            <a href="#steps">Como se Matricular</a>
+          </nav>
+        </div>
+
+        <!-- Contact Footer -->
+        <div>
+          <h4 class="footer-col-title">Contato</h4>
+          <address style="font-style:normal">
+            <div class="footer-links">
+              <span style="color:rgba(255,255,255,.55);font-size:.875rem">📍 Rua das Flores, 123 – Centro</span>
+              <span style="color:rgba(255,255,255,.55);font-size:.875rem">📞 (00) 0000-0000</span>
+              <span style="color:rgba(255,255,255,.55);font-size:.875rem">✉️ contato@epe.edu.br</span>
+              <span style="color:rgba(255,255,255,.55);font-size:.875rem">🕐 Seg–Sex 8h–18h</span>
+            </div>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 EPE – Escola Técnica de Enfermagem. Todos os direitos reservados.</p>
+        <p>CNPJ: 00.000.000/0001-00 · Autorizado pelo MEC</p>
+        <p style="color:rgba(255,255,255,.2);font-size:.72rem">Desenvolvido com ♥</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script>
+    // ─── NAVBAR SCROLL ───────────────────────────────────────
+    const navbar = document.getElementById('navbar');
+    const onScroll = () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // ─── HAMBURGER / MOBILE MENU ─────────────────────────────
+    const hamburger = document.getElementById('hamburgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+      const open = hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    document.querySelectorAll('.mobile-link, .mobile-menu .btn').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // ─── ACCORDION ───────────────────────────────────────────
+    function initAccordion(selector) {
+      document.querySelectorAll(selector).forEach(item => {
+        const header = item.querySelector('.acc-header, .faq-q');
+        if (!header) return;
+        const toggle = () => {
+          const isOpen = item.classList.contains('open');
+          // Close siblings
+          item.closest('.accordion-list, .faq-grid')
+            ?.querySelectorAll(selector)
+            .forEach(sib => {
+              sib.classList.remove('open');
+              const h = sib.querySelector('.acc-header, .faq-q');
+              h?.setAttribute('aria-expanded', 'false');
+            });
+          if (!isOpen) {
+            item.classList.add('open');
+            header.setAttribute('aria-expanded', 'true');
+          }
+        };
+        header.addEventListener('click', toggle);
+        header.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+      });
+    }
+
+    initAccordion('.acc-item');
+    initAccordion('.faq-item');
+
+    // ─── TESTIMONIAL SLIDER ──────────────────────────────────
+    (() => {
+      const track = document.getElementById('testiTrack');
+      const dotsContainer = document.getElementById('testiDots');
+      if (!track) return;
+
+      const cards = track.querySelectorAll('.testi-card');
+      let current = 0;
+      let perView = getPerView();
+      let total = Math.ceil(cards.length / perView);
+
+      function getPerView() {
+        if (window.innerWidth < 768) return 1;
+        if (window.innerWidth < 1024) return 2;
+        return 3;
+      }
+
+      function buildDots() {
+        dotsContainer.innerHTML = '';
+        for (let i = 0; i < total; i++) {
+          const d = document.createElement('button');
+          d.className = 'testi-dot' + (i === current ? ' active' : '');
+          d.setAttribute('aria-label', `Depoimento ${i + 1}`);
+          d.addEventListener('click', () => goTo(i));
+          dotsContainer.appendChild(d);
+        }
+      }
+
+      function goTo(index) {
+        current = Math.max(0, Math.min(index, total - 1));
+        const cardWidth = cards[0].offsetWidth + 24;
+        track.style.transform = `translateX(-${current * perView * cardWidth}px)`;
+        dotsContainer.querySelectorAll('.testi-dot').forEach((d, i) => {
+          d.classList.toggle('active', i === current);
+        });
+      }
+
+      buildDots();
+
+      document.getElementById('testiPrev').addEventListener('click', () => goTo(current - 1));
+      document.getElementById('testiNext').addEventListener('click', () => goTo(current + 1));
+
+      window.addEventListener('resize', () => {
+        const newPerView = getPerView();
+        if (newPerView !== perView) {
+          perView = newPerView;
+          total = Math.ceil(cards.length / perView);
+          current = 0;
+          buildDots();
+          goTo(0);
+        }
+      }, { passive: true });
+
+      // Auto-play
+      let autoplay = setInterval(() => goTo((current + 1) % total), 5000);
+      track.parentElement.addEventListener('mouseenter', () => clearInterval(autoplay));
+      track.parentElement.addEventListener('mouseleave', () => {
+        autoplay = setInterval(() => goTo((current + 1) % total), 5000);
+      });
+    })();
+
+    // ─── SCROLL REVEAL ───────────────────────────────────────
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => observer.observe(el));
+
+    // ─── COUNTER ANIMATION ───────────────────────────────────
+    const counters = document.querySelectorAll('[data-target]');
+    const counterObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = parseInt(el.dataset.target);
+        const suffix = el.dataset.suffix || '';
+        const duration = 1800;
+        const step = Math.ceil(target / (duration / 16));
+        let current = 0;
+        const timer = setInterval(() => {
+          current = Math.min(current + step, target);
+          el.textContent = current.toLocaleString('pt-BR') + suffix;
+          if (current >= target) clearInterval(timer);
+        }, 16);
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(c => counterObserver.observe(c));
+
+    // ─── PHONE MASK ──────────────────────────────────────────
+    const phoneInput = document.getElementById('telefone');
+    if (phoneInput) {
+      phoneInput.addEventListener('input', function () {
+        let v = this.value.replace(/\D/g, '').slice(0, 11);
+        if (v.length > 10) {
+          v = v.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+        } else if (v.length > 6) {
+          v = v.replace(/(\d{2})(\d{4})(\d+)/, '($1) $2-$3');
+        } else if (v.length > 2) {
+          v = v.replace(/(\d{2})(\d+)/, '($1) $2');
+        }
+        this.value = v;
+      });
+    }
+
+    // ─── FORM VALIDATION ─────────────────────────────────────
+    const form = document.getElementById('contactForm');
+    if (form) {
+      const validate = (input) => {
+        const grp = input.closest('.form-group');
+        if (!grp) return true;
+        const required = input.hasAttribute('required');
+        let valid = true;
+        if (required && !input.value.trim()) valid = false;
+        if (input.type === 'email' && input.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value)) valid = false;
+        grp.classList.toggle('has-error', !valid);
+        input.classList.toggle('invalid', !valid);
+        return valid;
+      };
+
+      form.querySelectorAll('input, textarea').forEach(el => {
+        el.addEventListener('blur', () => validate(el));
+        el.addEventListener('input', () => {
+          if (el.classList.contains('invalid')) validate(el);
+        });
+      });
+
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        let allValid = true;
+        form.querySelectorAll('input[required], textarea[required]').forEach(el => {
+          if (!validate(el)) allValid = false;
+        });
+        if (allValid) {
+          const btn = form.querySelector('button[type="submit"]');
+          btn.textContent = '✅ Enviado com sucesso!';
+          btn.style.background = 'linear-gradient(135deg,#2DC959,#1A8F3D)';
+          btn.disabled = true;
+          // In production: send to your backend / CRM here
+        }
+      });
+    }
+
+    // ─── SMOOTH SCROLL for anchor links ──────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+        const offset = target.getBoundingClientRect().top + window.scrollY - 80;
+        window.scrollTo({ top: offset, behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
